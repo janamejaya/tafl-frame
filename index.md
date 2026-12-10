@@ -14,7 +14,7 @@ Independent Researcher · Oak Ridge, Tennessee, USA
 
 **Posted:** 29 October 2026 · **DOI:** [10.5281/zenodo.23789136](https://doi.org/10.5281/zenodo.23789136)
 
-[Read the preprint on Zenodo (PDF)](https://zenodo.org/records/23789136/files/preprint_chowdhary_tafl_frame_10_29_2026.pdf?download=1) · [Zenodo record](https://zenodo.org/records/23789136) · [Author on GitHub](https://github.com/janamejaya) · [Citation](#citation)
+[Read the preprint on Zenodo (PDF)](https://zenodo.org/records/23789136/files/preprint_chowdhary_tafl_frame_10_29_2026.pdf?download=1) · [Zenodo record](https://zenodo.org/records/23789136) · [Citation](#citation)
 
 ## Abstract
 
@@ -116,4 +116,5 @@ Janamejaya Chowdhary. 2026. *A Constraints-based Framework for Transformer Posit
   url    = {https://zenodo.org/records/23789136}
 }
 ```
+
 
