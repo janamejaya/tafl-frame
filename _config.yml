@@ -1,0 +1,39 @@
+# TAFL-FRAME research page for GitHub Pages.
+# This site uses GitHub Pages' built-in Jekyll branch build.
+title: "A Constraints-based Framework for Transformer Positional Encodings"
+description: "TAFL-FRAME derives positional representation structure from explicit constraints on attention scores and content geometry."
+author: "Janamejaya Chowdhary"
+lang: "en"
+
+# Prepared for the project repository janamejaya/tafl-frame.
+# Change baseurl if a different repository name is selected during setup.
+# Use no trailing slash in either value.
+url: "https://janamejaya.github.io"
+baseurl: "/tafl-frame"
+
+paper:
+  title: "A Constraints-based Framework for Transformer Positional Encodings"
+  author: "Janamejaya Chowdhary"
+  pdf: "preprint.pdf"
+  zenodo_url: "https://zenodo.org/records/23789136"
+  # The author confirmed that the preprint was posted on 2026-10-29.
+  # Cite its release year; separately preserve the exact online posting date.
+  publication_date: "2026"
+  online_date: "2026/10/29"
+  doi: "10.5281/zenodo.23789136"
+
+# Optional Search Console / Bing verification values, when supplied by those services.
+google_site_verification: ""
+bing_site_verification: ""
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
