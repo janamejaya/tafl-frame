@@ -2,7 +2,7 @@
 
 Research page for **A Constraints-based Framework for Transformer Positional Encodings** by **Janamejaya Chowdhary**.
 
-[Read the website](https://janamejaya.github.io/tafl-frame/) · [Read the PDF](https://janamejaya.github.io/tafl-frame/preprint.pdf) · [Zenodo record](https://zenodo.org/records/23789136) · [DOI: 10.5281/zenodo.23789136](https://doi.org/10.5281/zenodo.23789136)
+[Read the website](https://janamejaya.github.io/tafl-frame/) · [Read the PDF on Zenodo](https://zenodo.org/records/23789136/files/preprint_chowdhary_tafl_frame_10_29_2026.pdf?download=1) · [Zenodo record](https://zenodo.org/records/23789136) · [DOI: 10.5281/zenodo.23789136](https://doi.org/10.5281/zenodo.23789136)
 
 Preprint posted **29 October 2026**.
 
@@ -26,10 +26,9 @@ No local website software is needed for these edits.
 | `index.md` | Website text, abstract, reading guide, and citation. |
 | `_config.yml` | Website address, author, DOI, dates, and optional search verification values. |
 | `_layouts/paper.html` | Page layout, styling, and scholarly metadata. |
-| `preprint.pdf` | The 108-page preprint, unchanged from the supplied PDF. |
 | `README.md` | These repository instructions; excluded from the website build. |
 
-When replacing the PDF with a later version, review the abstract, results summary, citation metadata, and reading-guide page numbers together.
+The PDF is hosted on Zenodo and is linked from this site. When a new version is posted, update the PDF links in `index.md` and this README, and review the abstract, results summary, citation metadata, and reading-guide page numbers together.
 
 ## Publishing configuration
 
@@ -39,6 +38,7 @@ This site uses Jekyll processing and the `paper` layout. Do not add a `.nojekyll
 
 ## Search metadata
 
-The published HTML includes scholarly citation metadata for the title, author, publication year, online posting date, DOI, abstract page, and PDF. The full abstract is visible without JavaScript.
+The published HTML includes scholarly citation metadata for the title, author, publication year, online posting date, DOI, and abstract page. The full abstract is visible without JavaScript. Full-text links lead to Zenodo; the page does not emit `citation_pdf_url` for the externally hosted PDF.
 
 For Google Search Console verification, the HTML verification value can be added to `google_site_verification` in `_config.yml`; `bing_site_verification` is available for Bing. Publishing does not guarantee search indexing or ranking. See [Google's indexing guidance](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl).
+

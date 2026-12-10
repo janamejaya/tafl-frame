@@ -14,7 +14,7 @@ Independent Researcher · Oak Ridge, Tennessee, USA
 
 **Posted:** 29 October 2026 · **DOI:** [10.5281/zenodo.23789136](https://doi.org/10.5281/zenodo.23789136)
 
-[Read the preprint (PDF)](preprint.pdf) · [Zenodo record](https://zenodo.org/records/23789136) · [Author on GitHub](https://github.com/janamejaya) · [Citation](#citation)
+[Read the preprint on Zenodo (PDF)](https://zenodo.org/records/23789136/files/preprint_chowdhary_tafl_frame_10_29_2026.pdf?download=1) · [Zenodo record](https://zenodo.org/records/23789136) · [Author on GitHub](https://github.com/janamejaya) · [Citation](#citation)
 
 ## Abstract
 
@@ -52,7 +52,7 @@ The step matrix is therefore independent of position, giving M(n + 1) = RM(n). T
 
 The discrete classification allows R in the orthogonal group O(d). A compatible smooth orthogonal extension exists for the orientation-preserving steps R in SO(d). The manuscript treats this extension as an additional hypothesis and keeps it separate from the discrete result. The rotation frequencies remain free parameters.
 
-[Read the worked derivation: Section 5, pp. 57–65](preprint.pdf#page=57).
+[Read the worked derivation: Section 5, pp. 57–65](https://zenodo.org/records/23789136/files/preprint_chowdhary_tafl_frame_10_29_2026.pdf?download=1#page=57).
 
 ## Three independently selectable axes
 
@@ -88,11 +88,11 @@ Adding the specified scalar scale-equivariance requirement to the same score for
 
 | Interest | Where to start |
 | --- | --- |
-| Comparing existing positional encoding methods | [Section 1: three-axis framework and survey](preprint.pdf#page=1) |
-| Understanding the five layers and constraint modes | [Sections 2–3: framework and multi-level constraints](preprint.pdf#page=16) |
-| Formulating and composing constraint specifications | [Section 4: constraint maps and pipelines](preprint.pdf#page=46) |
-| Following the derivation of the orthogonal-power family and rotational specialization | [Section 5: fully worked example](preprint.pdf#page=57) |
-| Exploring limitations, architectural proposals, and mathematical connections | [Section 6: discussion](preprint.pdf#page=65) |
+| Comparing existing positional encoding methods | [Section 1: three-axis framework and survey](https://zenodo.org/records/23789136/files/preprint_chowdhary_tafl_frame_10_29_2026.pdf?download=1#page=1) |
+| Understanding the five layers and constraint modes | [Sections 2–3: framework and multi-level constraints](https://zenodo.org/records/23789136/files/preprint_chowdhary_tafl_frame_10_29_2026.pdf?download=1#page=16) |
+| Formulating and composing constraint specifications | [Section 4: constraint maps and pipelines](https://zenodo.org/records/23789136/files/preprint_chowdhary_tafl_frame_10_29_2026.pdf?download=1#page=46) |
+| Following the derivation of the orthogonal-power family and rotational specialization | [Section 5: fully worked example](https://zenodo.org/records/23789136/files/preprint_chowdhary_tafl_frame_10_29_2026.pdf?download=1#page=57) |
+| Exploring limitations, architectural proposals, and mathematical connections | [Section 6: discussion](https://zenodo.org/records/23789136/files/preprint_chowdhary_tafl_frame_10_29_2026.pdf?download=1#page=65) |
 
 ## Scope and open directions
 
@@ -116,3 +116,4 @@ Janamejaya Chowdhary. 2026. *A Constraints-based Framework for Transformer Posit
   url    = {https://zenodo.org/records/23789136}
 }
 ```
+

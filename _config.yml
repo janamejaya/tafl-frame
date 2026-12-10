@@ -14,7 +14,6 @@ baseurl: "/tafl-frame"
 paper:
   title: "A Constraints-based Framework for Transformer Positional Encodings"
   author: "Janamejaya Chowdhary"
-  pdf: "preprint.pdf"
   zenodo_url: "https://zenodo.org/records/23789136"
   # The author confirmed that the preprint was posted on 2026-10-29.
   # Cite its release year; separately preserve the exact online posting date.
@@ -37,3 +36,4 @@ exclude:
   - Gemfile.lock
   - vendor
   - node_modules
+
